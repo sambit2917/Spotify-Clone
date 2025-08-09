@@ -1,0 +1,751 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.app {
+    height: 100vh;
+    background-color: black;
+    position: relative;
+}
+
+.main_container {
+    width: 100%;
+    height: 75%;
+    /* background-color: darkslateblue; */
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+/* Navigation bar style starts */
+nav {
+    width: 100%;
+    height: 65px;
+    /* background-color: darkcyan; */
+    /* background-color: black; */
+    display: flex;
+    justify-content: space-between;
+}
+
+.navleft {
+    height: 100%;
+    width: 45%;
+    /* background-color: darkblue; */
+    display: flex;
+    align-items: center;
+    /* gap: 15px; */
+}
+
+#logo {
+    height: 100%;
+    width: 10%;
+    /* background-color: darkgray; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 10px;
+}
+
+#logo>i {
+    font-size: 32px;
+    color: white;
+}
+
+#home {
+    height: 75%;
+    width: 53px;
+    background-color: rgb(31, 31, 31);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-left: 15px;
+}
+
+#home:hover {
+    cursor: pointer;
+    background-color: rgb(43, 43, 43);
+}
+
+#home>svg {
+    fill: white;
+    height: 25px;
+}
+
+#home>svg:hover {
+    height: 30px;
+}
+
+.content {
+    height: 75%;
+    width: 85%;
+    /* background-color: darkkhaki; */
+    background-color: rgb(31, 31, 31);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 100px;
+    border-radius: 25px;
+    color: rgb(179, 179, 179);
+    margin-left: 10px;
+}
+
+.content:hover {
+    background-color: rgb(51, 51, 51);
+    transition: all 0.5s;
+}
+
+.icon {
+    width: 60%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icon>i {
+    font-size: 23px;
+}
+
+.icon>p {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+#rightsearch {
+    height: 25px;
+    padding-left: 10px;
+    border-left: 1.5px solid darkgray;
+}
+
+#rightsearch>svg {
+    height: 25px;
+    width: 30px;
+    fill: rgb(179, 179, 179);
+    ;
+}
+
+#rightsearch>svg:hover {
+    cursor: pointer;
+    height: 27px;
+    fill: white;
+}
+
+.navright {
+    height: 100%;
+    width: 45%;
+    /* background-color: darkgoldenrod; */
+    display: flex;
+    align-items: center;
+}
+
+.right_para {
+    height: 70%;
+    width: 40%;
+    /* background-color: darkolivegreen; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    color: rgb(174, 174, 174);
+}
+
+#p1:hover {
+    font-size: 17px;
+    color: white;
+    cursor: pointer;
+}
+
+#p2:hover {
+    font-size: 17px;
+    color: white;
+    cursor: pointer;
+}
+
+#p3:hover {
+    font-size: 17px;
+    color: white;
+    cursor: pointer;
+}
+
+#line {
+    height: 55%;
+    width: 1px;
+    background-color: white;
+    margin-left: 20px;
+}
+
+.login {
+    height: 100%;
+    width: 60%;
+    /* background-color: darkorchid; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.down {
+    height: 100%;
+    width: 50%;
+    /* background-color: darkred; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: rgb(174, 174, 174);
+}
+
+.down>i {
+    font-size: 18px;
+}
+
+.down>i:hover {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.down>p {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.down>p:hover {
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.login_btn {
+    height: 85%;
+    width: 40%;
+    /* background-color: darksalmon; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login_btn>button {
+    height: 90%;
+    width: 80%;
+    border-radius: 30px;
+    border: none;
+    font-weight: 600;
+    font-size: 15px;
+    background-color: white;
+}
+
+/* Navigation bar style ends */
+
+/* Sidebar style starts  */
+
+.sidebar {
+    height: 100%;
+    width: 30%;
+    /* background-color: darkseagreen; */
+    background-color: rgb(18, 18, 18);
+    border-radius: 7px;
+    margin-left: 5px;
+}
+
+.side_header {
+    width: 100%;
+    height: 15%;
+    /* background-color: darkturquoise; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 15px 0px 15px;
+    /* box-shadow: 0 4px 8px -2px rgba(221, 217, 217, 0.2); */
+    /* z-index: 10; */
+}
+
+.side_header h3 {
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.header_icon {
+    height: 55%;
+    width: 10%;
+    /* background-color: darkviolet; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: 700;
+    color: rgb(179, 179, 179);
+}
+
+.header_icon:hover {
+    background-color: rgb(34, 34, 34);
+    color: rgb(245, 228, 228);
+    transition: all 0.3s;
+}
+
+
+.side_mid {
+    height: 40%;
+    width: 100%;
+    /* background-color: deeppink; */
+    overflow-y: scroll;
+    padding: 0px 0px 15px 7px;
+}
+
+.side_mid::-webkit-scrollbar {
+    background: transparent;
+}
+
+.side_mid::-webkit-scrollbar-thumb {
+    background-color: #888;
+    visibility: hidden;
+}
+
+.side_mid::-webkit-scrollbar-thumb:hover {
+    visibility: visible;
+    transition: all 3s;
+}
+
+.mid_box1 {
+    height: 90%;
+    width: 98%;
+    /* background-color: firebrick; */
+    background-color: rgb(31, 31, 31);
+    border-radius: 7px;
+    display: flex;
+    flex-direction: column;
+    /* gap: 10px; */
+    padding: 20px 30px 10px 20px;
+    /* z-index: 5; */
+}
+
+#mid_span {
+    width: 60%;
+    height: 20%;
+    /* background-color: forestgreen; */
+    color: rgb(245, 228, 228);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+#mid_span2 {
+    width: 60%;
+    height: 20%;
+    /* background-color: skyblue; */
+    color: rgb(179, 179, 179);
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+.mid_box1_btn {
+    height: 30%;
+    width: 40%;
+    /* background-color: sienna; */
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.mid_box1_btn button {
+    height: 90%;
+    width: 90%;
+    border-radius: 20px;
+    border: none;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.mid_box1_btn button:hover {
+    cursor: pointer;
+    height: 100%;
+    width: 100%;
+    transition: all 0.2s;
+}
+
+.mid_box2 {
+    height: 90%;
+    width: 98%;
+    /* background-color: dodgerblue; */
+    background-color: rgb(31, 31, 31);
+    margin-top: 25px;
+    border-radius: 7px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 30px 10px 20px;
+}
+
+#mid_box2_span {
+    width: 90%;
+    height: 20%;
+    /* background-color: forestgreen; */
+    color: rgb(245, 228, 228);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+#mid_box2_span2 {
+    width: 90%;
+    height: 20%;
+    /* background-color: skyblue; */
+    color: rgb(179, 179, 179);
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+.mid_box2_btn {
+    height: 30%;
+    width: 40%;
+    /* background-color: sienna; */
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.mid_box2_btn button {
+    height: 90%;
+    width: 100%;
+    border-radius: 20px;
+    border: none;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.mid_box2_btn button:hover {
+    cursor: pointer;
+    height: 100%;
+    width: 100%;
+    transition: all 0.2s;
+}
+
+.side_lower {
+    height: 45%;
+    width: 100%;
+    /* background-color: steelblue; */
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 20px 30px 10px 20px;
+}
+
+.side_lower_span {
+    width: 80%;
+    height: 15%;
+    /* background-color: saddlebrown; */
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.side_lower_span span {
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 600;
+    color: rgb(179, 179, 179);
+}
+
+.side_lower_midspan {
+    width: 50%;
+    height: 15%;
+    /* background-color: saddlebrown; */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.side_lower_midspan span {
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 600;
+    color: rgb(179, 179, 179);
+}
+
+#individual {
+    width: 15%;
+    height: 15%;
+    /* background-color: saddlebrown; */
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 600;
+    color: rgb(240, 240, 240);
+}
+
+.side_lower_btn {
+    width: 35%;
+    height: 25%;
+    /* background-color: olive; */
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.lower_btn {
+    height: 80%;
+    width: 90%;
+    border-radius: 30px;
+    border: 1px solid white;
+    background: transparent;
+    color: rgb(240, 240, 240);
+    font-weight: 800;
+}
+
+.lower_btn i {
+    font-size: 15px;
+    margin-right: 10px;
+}
+
+/* Sidebar style ends  */
+
+#mid_para {
+    height: 96%;
+    width: 1px;
+    /* background-color: white; */
+    background: transparent;
+    align-self: center;
+    cursor: pointer;
+}
+
+#mid_para:hover {
+    background-color: rgb(179, 179, 179);
+    transition: all 0.5s;
+}
+
+/* Right Container Style Starts */
+
+.righthome {
+    width: 68%;
+    height: 100%;
+    padding: 20px 10px;
+    background-color: rgba(128, 128, 128, 0.18);
+    border-radius: 10px;
+    overflow: scroll;
+    overflow-x: hidden;
+}
+
+.righthome::-webkit-scrollbar {
+    width: 0px;
+    height: 0px;
+
+}
+
+.righthome:hover::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+
+}
+
+.righthome::-webkit-scrollbar-thumb {
+    background: #88888842;
+    border-radius: 10px;
+}
+
+.righthome::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+.songlist {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 10px 0;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+
+.songs {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.song {
+    width: 25%;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    position: relative;
+}
+
+.song i {
+    display: none;
+
+}
+
+.song:hover i {
+    position: absolute;
+    display: block;
+    right: 20px;
+    bottom: 85px;
+    font-size: 3rem;
+    color: rgb(99, 250, 99);
+    background-color: black;
+    border-radius: 50px;
+}
+
+.song:hover {
+    background-color: rgba(128, 128, 128, 0.096);
+    box-shadow: 0px 2px 2px 2px rgba(128, 128, 128, 0);
+
+}
+
+.songs img {
+    width: 160px;
+    height: 160px;
+    border-radius: 15px;
+}
+
+.songs p {
+    font-size: 12px;
+    padding: 5px 0;
+    color: rgba(211, 211, 211, 0.797);
+    font-weight: 600;
+}
+
+
+.footerlist {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 10px;
+}
+
+.container {
+    display: flex;
+    gap: 60px;
+}
+
+.list1 li {
+    list-style: none;
+    padding: 5px;
+    color: gray;
+    cursor: pointer;
+
+}
+
+.list1 li:hover {
+    text-decoration: underline;
+
+}
+
+#list {
+    color: aliceblue;
+}
+
+.footericons {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.footericons i {
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 50%;
+    background-color: rgba(128, 128, 128, 0.146);
+}
+
+.footericons i:hover {
+    background-color: rgba(128, 128, 128, 0.58);
+}
+
+#hor {
+    width: 100%;
+    height: .5px;
+    background-color: rgba(128, 128, 128, 0.557);
+
+}
+
+#version {
+    padding: 50px 20px;
+    color: rgba(240, 248, 255, 0.66);
+    font-size: 14px;
+}
+
+.footerhome {
+    width: 100%;
+    height: 55px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: aliceblue;
+    background-image: linear-gradient(to right, purple, rgb(0, 102, 255));
+    margin: 10px 0;
+    padding: 15px;
+}
+
+.footerhome button {
+    padding: 15px 20px;
+    border-radius: 50px;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* Right Container Style Ends */
+
+/* Signup bar style Starts */
+.signup {
+    height: 11%;
+    width: 100%;
+    background: linear-gradient(to right, rgb(248, 80, 170), rgb(105, 105, 238), rgb(81, 153, 244));
+    position: fixed;
+    bottom: 5px;
+    margin: 0px 5px 0px 5px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.sign_left {
+    height: 100%;
+    width: 60%;
+    /* background-color: darkgray; */
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 7px;
+    padding-left: 15px;
+}
+
+#preview {
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+}
+
+#sign_up {
+    font-size: 16px;
+    color: white;
+}
+
+.sign_right {
+    height: 100%;
+    width: 15%;
+    /* background-color: skyblue; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sign_right button {
+    height: 70%;
+    width: 75%;
+    background-color: rgb(240, 240, 240);
+    border-radius: 30px;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Signup bar style Ends */
